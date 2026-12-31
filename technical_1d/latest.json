@@ -5,18 +5,18 @@
   "scanner_implementation_version": "1.0.0",
   "max_score": 25,
   "minimum_candidate_score": 25,
-  "generated_at_utc": "2026-12-30T06:37:53.912Z",
-  "fresh_scan_timestamp": "2026-12-30T06:37:53.912Z",
-  "as_of_exchange_utc": "2026-12-30T06:37:52.978Z",
-  "evidence_timestamp_utc": "2026-12-29T23:59:59.999Z",
-  "valid_until_utc": "2026-12-31T00:00:00.000Z",
+  "generated_at_utc": "2026-12-31T06:32:37.670Z",
+  "fresh_scan_timestamp": "2026-12-31T06:32:37.670Z",
+  "as_of_exchange_utc": "2026-12-31T06:32:36.621Z",
+  "evidence_timestamp_utc": "2026-12-30T23:59:59.999Z",
+  "valid_until_utc": "2027-01-01T00:00:00.000Z",
   "btc_gate": {
     "status": "NEUTRAL_NO_ALTCOIN_ADVICE",
     "side": "NEUTRAL",
     "symbol": "BTCUSDT",
     "source_market": "SPOT",
-    "rsi14": 44.12800476961704,
-    "candle_close_utc": "2026-12-29T23:59:59.999Z",
+    "rsi14": 50.326887853535894,
+    "candle_close_utc": "2026-12-30T23:59:59.999Z",
     "long_threshold_exclusive": 40,
     "short_threshold_exclusive": 80,
     "btc_confirmed_first": true
@@ -62,5 +62,5 @@
   "delivery_status": "DELIVERY_UNCONFIRMED",
   "decision_effect_status": "DECISION_EFFECT_UNCONFIRMED",
   "integration_status": "BTC_1D_RSI_ADVISORY_REQUIRES_SEPARATE_CONSUMER_VALIDATION",
-  "scan_id": "8f0ed37086d696ca8ee03caa46e766a85389cd3430c1d4d78e5f21dfcb5df32f"
+  "scan_id": "209360f7388ff26632218fbbaaa3ed106eb4c8fc84d812d415d6cdbe79356efa"
 }
